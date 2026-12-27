@@ -31,6 +31,7 @@ The workflow produces a structured `ReleaseResult` containing a readiness score,
 For a **NO-GO** result, the developer can select **Ask Bob to remediate**. IBM Bob receives write access only to an isolated copy of the uploaded repository, applies targeted corrections to confirmed findings, and records every file that was created, modified, or deleted. The original repository and original analysis remain unchanged. After reviewing the audited change set, the developer downloads the remediated repository as a ZIP archive.
 
 NotProdReady replaces a manual, trust-based deployment checklist with an evidence-driven IBM Bob workflow that helps engineering teams identify production risk before production does.
+
 ## How IBM Bob Was Used
 
 IBM Bob was used in two fundamental ways: as the development partner that helped build NotProdReady and as the agentic runtime that powers the product itself.
@@ -38,7 +39,7 @@ IBM Bob was used in two fundamental ways: as the development partner that helped
 ### 1. IBM Bob as the development partner
 
 Kazi Tasin used **IBM Bob 2.0** throughout the project’s development. Bob contributed directly to the application rather than being used only for ideation or documentation. 
-Kazi Tasin leveraged features like Agent mode, subagent, MCP, custom made skills (not-prod-ready).
+Kazi Tasin leveraged features like Agent mode, subagents, MCP, and custom-made skills (not-prod-ready).
 
 Bob assisted with:
 
@@ -58,7 +59,7 @@ Bob also created and used the project-level **`design-advisor` MCP server** to o
 
 The exported IBM Bob task sessions are included in [`bob_sessions/`](./bob_sessions/):
 
-| Session | IBM Bob contribution |
+| Session | IBM Bob c=Contribution |
 |---|---|
 | [`01-overhaul-carbon-ui-ux.md`](./bob_sessions/01-overhaul-carbon-ui-ux.md) | Complete product-wide IBM Carbon UI/UX overhaul |
 | [`02-refine-enterprise-ui-workflow.md`](./bob_sessions/02-refine-enterprise-ui-workflow.md) | Enterprise UI refinement, design-advisor MCP work, and end-to-end workflow fixes |
